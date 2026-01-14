@@ -1,0 +1,39 @@
+:root {
+  // Брендовые цвета
+  --color-primary: #1a5fb4;
+  --color-primary-light: #3584e4;
+  --color-primary-dark: #1c71d8;
+
+  // Акцентные цвета
+  --color-accent: #e5a50a;
+  --color-accent-light: #f6d32d;
+
+  // Фоновые цвета
+  --color-background: #ffffff;
+  --color-background-alt: #f6f6f6;
+  --color-background-card: #d6d0d0;
+
+  // Текстовые цвета
+  --color-text-primary: #1a1a1a;
+  --color-text-secondary: #5e5e5e;
+  --color-text-tertiary: #999999;
+  --color-text-inverse: #ffffff;
+
+  // Границы и разделители
+  --color-border: #e0e0e0;
+  --color-border-light: #f0f0f0;
+
+  // Системные цвета
+  --color-success: #2ec27e;
+  --color-warning: #e5a50a;
+  --color-error: #e01b24;
+  --color-info: #1c71d8;
+
+  // Шрифты
+  --font-family-sans: var(--font-geist-sans), system-ui, -apple-system,
+    sans-serif;
+  --font-family-mono: var(--font-geist-mono), monospace;
+  --font-family-manrope: var(--font-manrope), system-ui, -apple-system,
+    sans-serif;
+}
+

@@ -1,0 +1,129 @@
+@use "@/styles/variables.scss";
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--color-background);
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  backdrop-filter: blur(10px);
+  background-color: rgba(var(--color-background), 0.95);
+}
+
+.nav {
+  display: flex;
+
+  a {
+    color: var(--color-text-primary);
+    position: relative;
+
+    &:hover {
+      text-decoration: none;
+      color: var(--color-primary);
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 1px;
+      background-color: var(--color-primary);
+      transition: width 0.3s ease;
+    }
+
+    &:hover::after {
+      width: 100%;
+    }
+  }
+
+  @media (max-width: 991px) {
+    gap: 24px;
+
+    a {
+      font-size: 14px;
+    }
+  }
+
+}
+
+.burgerButton {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  width: 30px;
+  height: 24px;
+  position: relative;
+  padding: 0;
+  z-index: 1001;
+
+  @media (max-width: 991px) {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 4px;
+    border-radius: 4px;
+  }
+}
+
+.burgerLine {
+  display: block;
+  width: 100%;
+  height: 3px;
+  background-color: var(--color-text-primary);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+  
+  &:nth-child(1) {
+    transform-origin: top left;
+  }
+  
+  &:nth-child(2) {
+    opacity: 1;
+    transition: opacity 0.3s ease;
+  }
+  
+  &:nth-child(3) {
+    transform-origin: bottom left;
+  }
+  
+  .burgerButton:hover & {
+    background-color: var(--color-primary);
+  }
+  
+  &.active:nth-child(1) {
+    transform: rotate(45deg) translate(4px, -1px);
+  }
+  
+  &.active:nth-child(2) {
+    opacity: 0;
+  }
+  
+  &.active:nth-child(3) {
+    transform: rotate(-45deg) translate(4px, 1px);
+  }
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+
+  @media (max-width: 991px) {
+    a {
+      display: none; 
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .nav {
+    display: flex; 
+  }
+}

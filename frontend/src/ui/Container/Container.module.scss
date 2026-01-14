@@ -1,0 +1,16 @@
+@use '@/styles/variables.scss';
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 8px 36px;
+  max-width: 1536px;
+  margin: 0 auto;
+
+  @media (max-width: 768px) {
+    padding: 4px 20px;
+    gap: 16px;
+  }
+}
